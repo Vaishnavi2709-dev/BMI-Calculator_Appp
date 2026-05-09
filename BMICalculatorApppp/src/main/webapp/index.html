@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>BMI Calculator</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="js/script.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>BMI Calculator</h1>
+
+        <p class="subtitle">
+            Servlet + MySQL Project
+        </p>
+
+        <form action="bmi" method="post"
+              onsubmit="return validateForm()">
+
+            <input type="text"
+                   name="name"
+                   id="name"
+                   placeholder="Enter Your Name">
+
+            <input type="number"
+                   name="weight"
+                   id="weight"
+                   placeholder="Enter Weight in KG"
+                   step="0.01">
+
+            <input type="number"
+                   name="height"
+                   id="height"
+                   placeholder="Enter Height in CM"
+                   step="0.01">
+
+            <button type="submit">
+                Calculate BMI
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
